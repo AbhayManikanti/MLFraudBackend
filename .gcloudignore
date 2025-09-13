@@ -1,0 +1,19 @@
+# This file specifies files and directories that should be ignored when deploying to Google Cloud.
+# It helps to reduce the deployment size and avoid unnecessary files.
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore virtual environment directories
+venv/
+env/
+
+# Ignore local configuration files
+*.env
+
+# Ignore deployment scripts (we don't need this in the container)
+deploy.sh
+
+# Ignore any other files that are not needed for deployment
+*.log

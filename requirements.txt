@@ -1,0 +1,9 @@
+fastapi
+joblib
+pandas
+numpy
+shap
+uvicorn[standard]
+aiohttp
+xgboost
+websockets
